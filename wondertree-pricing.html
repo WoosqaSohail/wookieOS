@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WonderTree pricing — case study by woosqa</title>
+  <meta name="description" content="How I redesigned WonderTree's pricing so a parent and a school can each find their plan. A product design case study." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="css/wondertree-pricing.css" />
+</head>
+<body class="cs">
+<main>
+
+<!-- ============ COVER ============ -->
+<header class="cs-wrap">
+  <div class="cs-cover">
+    <img class="cs-star cs-star--tl" src="images/wondertree-pricing/star-doodle.svg" alt="" aria-hidden="true" />
+    <img class="cs-star cs-star--tr" src="images/wondertree-pricing/star-doodle.svg" alt="" aria-hidden="true" />
+    <p class="cs-cover__brand">WonderTree case study</p>
+    <h1 class="cs-cover__title">One pricing page. <span>Two kinds of buyer.</span></h1>
+    <p class="cs-cover__lead">I redesigned how WonderTree sells to parents and to schools, and built both pages.</p>
+
+    <div class="cs-devices">
+      <div class="cs-browser">
+        
+        <img src="images/wondertree-pricing/live-fold-desktop.webp" width="1425" height="1010" alt="The live pricing page: Try free. Keep playing., a Premium card with a 14-day trial, and an Institutions card." />
+      </div>
+      <div class="cs-phone"><img src="images/wondertree-pricing/live-fold-phone.webp" width="390" height="844" alt="The same page on a phone, Premium first." /></div>
+    </div>
+
+    <dl class="cs-facts">
+      <div><dt>My role</dt><dd>Product designer</dd></div>
+      <div><dt>What I did</dt><dd>Research, UI design, front-end build</dd></div>
+      <div><dt>Pages</dt><dd>Pricing and Institutions, in English and Arabic</dd></div>
+      <div><dt>Status</dt><dd><a href="https://www.wondertree.co/pricing" target="_blank" rel="noopener">Live on wondertree.co</a></dd></div>
+    </dl>
+  </div>
+</header>
+
+<!-- ============ SCENARIOS ============ -->
+<section class="cs-wrap cs-sec" aria-labelledby="h-people">
+  <p class="cs-eyebrow">Who comes to the page</p>
+  <h2 class="cs-h" id="h-people">Two people. <span>One page.</span></h2>
+  <p class="cs-lead">WonderTree makes movement games that help children with special needs practise between therapy sessions. Two very different people come to its pricing page.</p>
+  <div class="cs-people">
+    <article class="cs-person">
+      <span class="cs-chip">A parent</span>
+      <p>Her son sees a therapist twice a month. At night she opens the pricing page to see if practice at home is worth paying for. The banner says two games are free forever. The headline says free trial. The first card says $0.</p>
+      <p class="cs-person__q">“Which free am I starting?”</p>
+    </article>
+    <article class="cs-person cs-person--blue">
+      <span class="cs-chip">A therapy centre</span>
+      <p>The centre lead wants WonderTree for a room of children. The page shows Free, Premium and Family. Family is for siblings at home. So she buys one Premium account and passes it from child to child.</p>
+      <p class="cs-person__q">“Where is the plan for my centre?”</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ WHAT WAS WRONG ============ -->
+<section class="cs-wrap cs-sec" aria-labelledby="h-wrong">
+  <p class="cs-eyebrow">The problem</p>
+  <h2 class="cs-h" id="h-wrong">Two free offers, <span>and no plan for schools</span></h2>
+  <p class="cs-lead">Where I started: the pricing page as it stood before this redesign.</p>
+  <div class="cs-found">
+    <figure class="cs-shot"><div class="cs-shot__in">
+      <img src="images/wondertree-pricing/v1-start.webp" width="1140" height="760" alt="The old pricing page: a banner says 2 games, free forever, the headline says free trial, and three cards show Free $0, Premium $14.99 and Family $20.99." />
+      <span class="cs-ring" style="left:31%;top:.4%;width:16%;height:4.4%"><b>1</b></span>
+      <span class="cs-ring" style="left:30.3%;top:21.6%;width:39.6%;height:7.4%"><b>1</b></span>
+      <span class="cs-ring cs-ring--r" style="left:72.8%;top:46%;width:22.4%;height:9.6%"><b>2</b></span>
+      <span class="cs-ring" style="left:33%;top:59.6%;width:11.6%;height:11.4%"><b>3</b></span>
+      <span class="cs-ring" style="left:52%;top:59.6%;width:18.2%;height:11.4%"><b>4</b></span>
+    </div></figure>
+    <ol class="cs-issues">
+      <li><b>Two free offers on one screen.</b> “Free forever” in the banner, “free trial” in the headline. Across the site, free was told four different ways.</li>
+      <li><b>No plan for schools.</b> Family meant siblings at home, not a room of children.</li>
+      <li><b>A $0 card next to the trial.</b> The first step was already a choice.</li>
+      <li><b>Nothing to measure the price against.</b> Is $14.99 a lot? Next to therapy, it is not, but the page never said so.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ WHAT I CHANGED ============ -->
+<section class="cs-wrap cs-sec" aria-labelledby="h-fixed">
+  <p class="cs-eyebrow">The fix</p>
+  <h2 class="cs-h" id="h-fixed">One offer, <span>and a page for each buyer</span></h2>
+  <p class="cs-lead">The same four problems, fixed on the live pages.</p>
+  <div class="cs-fixes">
+    <article class="cs-fix">
+      <span class="cs-fix__n">1</span>
+      <h3>One offer, on every page</h3>
+      <p>Banners, buttons and cards all say the same thing.</p>
+      <div class="cs-fix__demo">
+        <span class="wt-btn wt-btn--blue">Try 14 Days Free</span>
+        <small class="wt-small">Starts with 3 games. No card needed.</small>
+      </div>
+    </article>
+    <article class="cs-fix">
+      <span class="cs-fix__n">2</span>
+      <h3>A page for schools</h3>
+      <p>Centres get their own page, with one plan priced per child.</p>
+      <div class="cs-fix__demo">
+        <span class="wt-display wt-display--sm">Every child. Every room.</span>
+      </div>
+    </article>
+    <article class="cs-fix">
+      <span class="cs-fix__n">3</span>
+      <h3>One free step</h3>
+      <p>The trial lives inside Premium. There is no $0 card.</p>
+      <div class="cs-fix__demo"><span class="wt-badge"><b>14 days</b>free</span></div>
+    </article>
+    <article class="cs-fix">
+      <span class="cs-fix__n">4</span>
+      <h3>The price next to therapy</h3>
+      <p>A calculator puts a month of WonderTree next to the family’s own sessions.</p>
+      <div class="cs-fix__demo cs-fix__demo--rows">
+        <p class="wt-row2"><span>Your therapy</span><span class="wt-dots"></span><b class="wt-hl">$600</b></p>
+        <p class="wt-row2"><span>WonderTree</span><span class="wt-dots"></span><b class="wt-hl">$8.33</b></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ FOR PARENTS ============ -->
+<section class="cs-band cs-band--blue cs-sec" aria-labelledby="h-parents">
+  <div class="cs-wrap">
+    <p class="cs-eyebrow">For parents</p>
+  <h2 class="cs-h cs-h--light" id="h-parents">Two designs <span>I let go</span></h2>
+
+    <!-- the $0 card -->
+    <div class="cs-panel">
+      <div class="cs-panel__head">
+        <h3 class="cs-h3">The free $0 card</h3>
+        <p>My first version still had three cards. They looked complete, but the $0 card and the trial were two ways in.</p>
+      </div>
+      <div class="cs-vs cs-vs--stack">
+        <div class="cs-vs__side">
+          <p class="cs-vs__label cs-vs__label--old">My first version</p>
+          <div class="wt-cards wt-cards--3">
+            <div class="wt-plan wt-plan--marked">
+              <span class="cs-mark cs-mark--in">1</span>
+              <p class="wt-plan__name">Free</p>
+              <p class="wt-plan__for">For trying every game</p>
+              <p class="wt-price"><b>$0</b><span>/month<br>no card needed</span></p>
+              <span class="wt-btn">Start Free</span>
+            </div>
+            <div class="wt-plan wt-plan--featured">
+              <span class="wt-ribbon">Most popular</span>
+              <p class="wt-plan__name">Premium</p>
+              <p class="wt-plan__for">For one child, unlimited play</p>
+              <p class="wt-price wt-price--band"><b>$9.99</b><span>/month</span></p>
+              <span class="wt-btn wt-btn--blue">Get Premium</span>
+            </div>
+            <div class="wt-plan">
+              <p class="wt-plan__name">Institutions</p>
+              <p class="wt-plan__for">For therapy centres &amp; schools</p>
+              <p class="wt-price"><b>Custom</b><span>seat-based<br>licensing</span></p>
+              <span class="wt-btn">See institution plans</span>
+            </div>
+          </div>
+          <ul class="cs-notes"><li><span class="cs-num">1</span>A $0 card is a second free door, next to the trial.</li></ul>
+        </div>
+        <div class="cs-vs__side">
+          <p class="cs-vs__label">Live now</p>
+          <div class="wt-cards wt-cards--2">
+            <div class="wt-plan wt-plan--featured">
+              <span class="wt-ribbon">Most popular</span>
+              <span class="wt-badge wt-badge--corner"><b>14 days</b>free</span>
+              <p class="wt-plan__name">Premium</p>
+              <p class="wt-plan__for">For one child, every game</p>
+              <p class="wt-price wt-price--band"><b>$8.33</b><span>/month<br>billed $99.99 yearly</span></p>
+              <span class="wt-btn wt-btn--blue">Try 14 Days Free</span>
+              <small class="wt-small">Starts with 3 games. No card needed.</small>
+            </div>
+            <div class="wt-plan">
+              <p class="wt-plan__name">Institutions</p>
+              <p class="wt-plan__for">For therapy centres &amp; schools</p>
+              <p class="wt-price"><b>Custom</b><span>seat-based<br>licensing</span></p>
+              <span class="wt-btn">See institution plans</span>
+            </div>
+          </div>
+          <ul class="cs-notes cs-notes--ok"><li><span class="cs-num cs-num--ok" aria-hidden="true">✓</span>One way in: the 14-day trial is part of Premium.</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- the sliders -->
+    <div class="cs-panel">
+      <div class="cs-panel__head">
+        <h3 class="cs-h3">The two sliders</h3>
+        <p>The calculator asks for the family’s own therapy, then shows a month of WonderTree next to it. Try both.</p>
+      </div>
+      <div class="cs-vs">
+        <div class="cs-vs__side">
+          <p class="cs-vs__label cs-vs__label--old">My first version</p>
+          <div class="wt-calc" data-calc-before>
+            <div class="wt-in">
+              <p class="wt-label">Your child’s therapy</p>
+              <label class="wt-field" for="cb-sessions">
+                <span class="wt-row"><span class="cs-tagged"><span class="cs-mark cs-mark--tag">1</span>Sessions a month</span><output id="cb-sessions-out" for="cb-sessions">4</output></span>
+                <input type="range" id="cb-sessions" min="1" max="12" step="1" value="4" />
+              </label>
+              <label class="wt-field" for="cb-price">
+                <span class="wt-row"><span class="cs-tagged"><span class="cs-mark cs-mark--tag">2</span>Cost per session</span><output id="cb-price-out" for="cb-price">$150</output></span>
+                <input type="range" id="cb-price" min="40" max="300" step="10" value="150" />
+              </label>
+            </div>
+            <div class="wt-out" aria-live="polite">
+              <p class="wt-kicker"><mark class="wt-hl">A whole month</mark> of WonderTree costs</p>
+              <p class="wt-statement">Less than one session.</p>
+              <p class="wt-row2"><span>Your therapy</span><span class="wt-dots" aria-hidden="true"></span><b class="wt-hl" id="cb-therapy">$600</b><small>/month</small></p>
+              <p class="wt-row2"><span>WonderTree</span><span class="wt-dots" aria-hidden="true"></span><b class="wt-hl">$9.99</b><small>/month</small></p>
+            </div>
+          </div>
+          <ul class="cs-notes"><li><span class="cs-num">1</span>Sessions are a small whole number, but a slider makes you aim for one.</li><li><span class="cs-num">2</span>Dollars only, for visitors from every country.</li></ul>
+        </div>
+        <div class="cs-vs__side">
+          <p class="cs-vs__label">Live now</p>
+          <div class="wt-calc" data-calc-after>
+            <div class="wt-in">
+              <div class="wt-in__top">
+                <p class="wt-label">Your child’s therapy</p>
+                <label class="wt-cur"><span>Visitor from</span>
+                  <select id="ca-cur" aria-label="Demo: visitor country">
+                    <option value="USD">US</option><option value="GBP">UK</option><option value="AED">UAE</option><option value="PKR">Pakistan</option>
+                  </select>
+                </label>
+              </div>
+              <div class="wt-score">
+                <div class="wt-col">
+                  <span class="wt-lbl" id="ca-sessions-lbl">Sessions per month</span>
+                  <span class="wt-count">
+                    <button type="button" data-step="-1" aria-label="One fewer session"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
+                    <input class="wt-num" id="ca-sessions" type="number" inputmode="numeric" min="1" max="30" value="4" aria-labelledby="ca-sessions-lbl" />
+                    <button type="button" data-step="1" aria-label="One more session"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M7 2v10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
+                  </span>
+                </div>
+                <div class="wt-col">
+                  <span class="wt-lbl">Cost per session</span>
+                  <span class="wt-amt"><span id="ca-sym">$</span><input class="wt-num" id="ca-price-in" type="number" inputmode="numeric" value="150" aria-label="Cost per session" /></span>
+                  <input type="range" id="ca-price" min="20" max="500" step="5" value="150" aria-label="Cost per session" />
+                </div>
+              </div>
+            </div>
+            <div class="wt-out" aria-live="polite">
+              <p class="wt-kicker"><mark class="wt-hl">A whole month</mark> of WonderTree costs</p>
+              <p class="wt-statement">Less than one session.</p>
+              <p class="wt-row2"><span>Your therapy</span><span class="wt-dots" aria-hidden="true"></span><b class="wt-hl" id="ca-therapy">$600</b><small>/month</small></p>
+              <p class="wt-row2"><span>WonderTree</span><span class="wt-dots" aria-hidden="true"></span><b class="wt-hl" id="ca-wt">$8.33</b><small>/month</small></p>
+            </div>
+          </div>
+          <ul class="cs-notes cs-notes--ok"><li><span class="cs-num cs-num--ok" aria-hidden="true">✓</span>A counter for sessions: tap + or −.</li><li><span class="cs-num cs-num--ok" aria-hidden="true">✓</span>The money follows the visitor’s country. The menu here lets you try it.</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOR SCHOOLS ============ -->
+<section class="cs-band cs-band--yellow cs-sec" aria-labelledby="h-schools">
+  <div class="cs-wrap">
+    <img class="cs-band__art" src="images/wondertree-pricing/institutions-hero.svg" alt="" aria-hidden="true" width="356" height="452" />
+    <p class="cs-eyebrow">For schools</p>
+  <h2 class="cs-h" id="h-schools">A page <span>of their own</span></h2>
+    <p class="cs-lead">Schools, therapy centres and hospitals buy seats, not one account. Their page went through the same cuts.</p>
+
+    <!-- three cards to one -->
+    <div class="cs-panel">
+      <div class="cs-panel__head">
+        <h3 class="cs-h3">Three plans became one</h3>
+        <p>My first version split buyers by size. A centre had to decide which kind it was before it could ask for a price.</p>
+      </div>
+      <p class="cs-vs__label cs-vs__label--old">My first version</p>
+      <div class="wt-cards wt-cards--3 wt-cards--mini">
+        <div class="wt-plan">
+          <span class="cs-mark cs-mark--in">1</span>
+          <p class="wt-plan__name">Families</p>
+          <p class="wt-plan__for">For one child at home</p>
+          <p class="wt-price"><b>$9.99</b><span>/month</span></p>
+          <span class="wt-btn">See family plans</span>
+        </div>
+        <div class="wt-plan wt-plan--featured">
+          <span class="wt-ribbon">Most popular</span>
+          <span class="cs-mark cs-mark--in">2</span>
+          <p class="wt-plan__name">Schools</p>
+          <p class="wt-plan__for">One school or centre, up to 100 children</p>
+          <p class="wt-price wt-price--band"><b class="wt-quote">Priced per child</b></p>
+          <span class="wt-btn wt-btn--blue">Request a Demo</span>
+        </div>
+        <div class="wt-plan">
+          <p class="wt-plan__name">Institutions</p>
+          <p class="wt-plan__for">Hospitals, NGOs and multi-site networks</p>
+          <p class="wt-price"><b class="wt-quote">Contact us</b></p>
+          <span class="wt-btn">Request a Demo</span>
+        </div>
+      </div>
+      <ul class="cs-notes"><li><span class="cs-num">1</span>A parent plan on the school page.</li><li><span class="cs-num">2</span>Two plans that end in the same demo form, split at 100 children.</li></ul>
+
+      <p class="cs-vs__label">Live now</p>
+      <div class="wt-one">
+        <span class="wt-ribbon">One plan, every child</span>
+        <div class="wt-one__buy">
+          <p class="wt-plan__name wt-plan__name--blue">WonderTree for Institutions</p>
+          <p class="wt-plan__for">For schools, therapy centres, hospitals &amp; NGOs</p>
+          <p class="wt-price wt-price--band"><b class="wt-quote">Priced per child</b></p>
+          <span class="wt-btn wt-btn--blue">Request a Demo</span>
+          <p class="wt-one__parent">Looking for one child at home? <b>See Premium →</b></p>
+        </div>
+        <div class="wt-one__inc">
+          <p class="wt-label">Everything included</p>
+          <ul class="wt-list">
+            <li>All 25+ games, unlimited play for every child</li>
+            <li>One admin dashboard for every site</li>
+            <li>Progress report for every child, exportable</li>
+            <li>Cohort-level outcome reports</li>
+            <li>Licences families can use at home</li>
+            <li>Onboarding and teacher &amp; therapist training</li>
+          </ul>
+        </div>
+      </div>
+      <ul class="cs-notes cs-notes--ok"><li><span class="cs-num cs-num--ok" aria-hidden="true">✓</span>One card, one button.</li><li><span class="cs-num cs-num--ok" aria-hidden="true">✓</span>A parent who lands here by mistake gets a way back to Premium.</li></ul>
+    </div>
+
+    <!-- tabs to all four steps -->
+    <div class="cs-panel">
+      <div class="cs-panel__head">
+        <h3 class="cs-h3">Tabs became four steps in view</h3>
+        <p>“How it works” was a list of tabs, so a reader saw one step at a time. A buyer needs the whole plan at once: what happens on day one, and what happens at home.</p>
+      </div>
+      <div class="cs-vs cs-vs--steps">
+        <div class="cs-vs__side">
+          <p class="cs-vs__label cs-vs__label--old">My first version</p>
+          <div class="wt-tabs">
+            <span class="cs-mark cs-mark--in">1</span>
+            <ul class="wt-tabs__list">
+              <li class="is-on"><b>1</b>Book a demo</li>
+              <li><b>2</b>Set up your rooms</li>
+              <li><b>3</b>Track every child</li>
+              <li><b>4</b>Take it home</li>
+            </ul>
+            <div class="wt-tabs__panel">A 30-minute call. We show the games live and learn about your children.</div>
+          </div>
+          <ul class="cs-notes"><li><span class="cs-num">1</span>Three of the four steps hide behind clicks.</li></ul>
+        </div>
+        <div class="cs-vs__side">
+          <p class="cs-vs__label">Live now</p>
+          <ol class="wt-steps">
+            <li><span class="wt-steps__chip">Day 1</span><b>Book a demo</b>A 30-minute call and a price for your seats.</li>
+            <li><span class="wt-steps__chip">Week 1</span><b>Set up your rooms</b>Any laptop with a webcam is a station.</li>
+            <li><span class="wt-steps__chip">Every session</span><b>Track every child</b>A report for each child, a dashboard for the group.</li>
+            <li><span class="wt-steps__chip">Every evening</span><b>Take it home</b>Licences move to parents for practice at home.</li>
+          </ol>
+          <ul class="cs-notes cs-notes--ok"><li><span class="cs-num cs-num--ok" aria-hidden="true">✓</span>All four steps in view, each with when it happens.</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- visitor pass -->
+    <div class="cs-panel cs-panel--pass">
+      <div class="cs-panel__head">
+        <h3 class="cs-h3">A small reward for filling the form</h3>
+        <p>The demo form is the only button on the page that matters. As the buyer types, a visitor pass prints their name. Try it.</p>
+      </div>
+      <div class="wt-demo">
+        <form class="wt-form" onsubmit="return false">
+          <label>Name<input type="text" data-pass-in="name" autocomplete="off" /></label>
+          <label>Organisation<input type="text" data-pass-in="org" autocomplete="off" /></label>
+          <label>Number of children
+            <select data-pass-in="seats"><option>1–10</option><option>11–50</option><option>51–200</option><option>200+</option></select>
+          </label>
+        </form>
+        <div class="wt-pass" aria-live="polite">
+          <span class="wt-pass__clip"></span>
+          <span class="wt-pass__kicker">WonderTree · Visitor pass</span>
+          <span class="wt-pass__star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 16.8l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="#ffcc00" stroke="#1b1a1a" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <b class="wt-pass__name" data-pass="name" data-empty="Your name">Your name</b>
+          <span class="wt-pass__org" data-pass="org" data-empty="Your organisation">Your organisation</span>
+          <span class="wt-pass__seats"><span data-pass="seats">1–10</span> children</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUTH CHECK ============ -->
+<section class="cs-wrap cs-sec" aria-labelledby="h-truth">
+  <p class="cs-eyebrow">Before launch</p>
+  <h2 class="cs-h" id="h-truth">Every claim near the price, <span>checked</span></h2>
+  <p class="cs-lead">This is a health product sold to parents. One wrong line next to the price costs more than any layout can win back.</p>
+  <div class="cs-claims">
+    <article class="cs-claim">
+      <p class="cs-claim__topic">Refund</p>
+      <p class="cs-claim__old">30-day money-back guarantee</p>
+      <p class="cs-claim__new">3-day refund window</p>
+      <p class="cs-claim__src">Matched to the refund policy page.</p>
+    </article>
+    <article class="cs-claim">
+      <p class="cs-claim__topic">Medical line</p>
+      <p class="cs-claim__old">Talk to a medical professional online</p>
+      <p class="cs-claim__new">Games made with input from medical professionals</p>
+      <p class="cs-claim__src">Matched to what the plans include.</p>
+    </article>
+    <article class="cs-claim">
+      <p class="cs-claim__topic">Testimonials</p>
+      <p class="cs-claim__old">Sample quotes</p>
+      <p class="cs-claim__new">Real quotes, with written permission</p>
+      <p class="cs-claim__src">A build check stopped the site from building while a sample quote was left.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ STYLE ============ -->
+<section class="cs-band cs-band--ink cs-sec" aria-labelledby="h-style">
+ <div class="cs-wrap">
+  <p class="cs-eyebrow">Visual system</p>
+  <h2 class="cs-h cs-h--light" id="h-style">Borrowed from the autism page, <span>on purpose</span></h2>
+  <p class="cs-lead">The pricing pages reuse the parts of WonderTree’s autism page, so the whole site reads as one product.</p>
+  <div class="cs-style">
+    <div class="cs-style__type">
+      <p class="cs-style__big">Bebas</p>
+      <p><b>Bebas Neue</b> for short headlines a parent reads at a glance.</p>
+      <p class="cs-style__body">Raleway for everything they read closely.</p>
+    </div>
+    <div class="cs-style__col">
+      <div class="cs-swatch"><i style="background:#0066ff"></i><p><b>Blue #0066FF</b> Actions</p></div>
+      <div class="cs-swatch"><i style="background:#ffcc00"></i><p><b>Yellow #FFCC00</b> The offer</p></div>
+      <div class="cs-swatch"><i style="background:#1b1a1a"></i><p><b>Ink #1B1A1A</b> Text and outlines</p></div>
+    </div>
+    <div class="cs-style__space">
+      <p class="cs-style__num">72<small>px</small></p>
+      <p>The same gap between every section of both pages, so a long page feels calm.</p>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ OUTCOME ============ -->
+<section class="cs-wrap cs-sec" aria-labelledby="h-out">
+  <p class="cs-eyebrow">Outcome</p>
+  <h2 class="cs-h" id="h-out">What changed <span>for the user</span></h2>
+  <p class="cs-lead">The pricing pages are new, so their numbers come next. Before them, I worked on the site’s content cleanup and the autism page. Site-wide, 28 days after against the 28 days before:</p>
+  <dl class="cs-stats">
+    <div class="cs-stat"><dt>Clicks from Google a month</dt><dd><s>6,912</s><b>7,655</b></dd><p class="cs-stat__up">+10.8%</p></div>
+    <div class="cs-stat"><dt>Click-through rate</dt><dd><s>2.25%</s><b>2.70%</b></dd><p class="cs-stat__up">+20%</p></div>
+    <div class="cs-stat"><dt>Average Google position</dt><dd><s>11.7</s><b>8.5</b></dd><p class="cs-stat__up">3 places higher</p></div>
+    <div class="cs-stat cs-stat--plain"><dt>Sessions a month</dt><dd><b>14,270</b></dd><p class="cs-stat__up">Microsoft Clarity</p></div>
+  </dl>
+  <p class="cs-small">Source: Google Search Console and Microsoft Clarity. These come from the earlier site work, not from the pricing pages.</p>
+  <div class="cs-out">
+    <div class="cs-out__card">
+      <h3 class="cs-h3">Now</h3>
+      <ul class="cs-out__list">
+        <li>A parent sees one offer everywhere: 14 days free, no card.</li>
+        <li>A parent checks the value with their own therapy bill, in their own money.</li>
+        <li>A centre lands on a page made for it, with one plan and one button.</li>
+        <li>English and Arabic shipped together. The Arabic pages mirror the English ones for right-to-left reading.</li>
+        <li>Every claim near the price matches its source.</li>
+      </ul>
+    </div>
+    <div class="cs-out__card cs-out__card--yellow">
+      <h3 class="cs-h3">What I will measure next</h3>
+      <p>Too few visits for an A/B test, so I compare before and after.</p>
+      <ul class="cs-out__list">
+        <li>Clicks from the pricing page to sign-up</li>
+        <li>How many visitors scroll to the calculator and the FAQ</li>
+        <li>Search clicks for the English and Arabic pricing pages</li>
+        <li>Demo requests from the institutions page</li>
+      </ul>
+    </div>
+    <div class="cs-out__card cs-out__card--wide">
+      <h3 class="cs-h3">What I took away</h3>
+      <ul class="cs-out__list">
+        <li><b>Agree the offer before the layout.</b> My design was ready before the offer was. Work stopped until the business chose, and parts were done twice.</li>
+        <li><b>A $0 card is a promise.</b> If the games lock after a trial, show the trial on the paid plan.</li>
+        <li><b>Supporting parts stay quiet.</b> The trial strip, the price comparison and the logos all got better when they got simpler.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="cs-wrap cs-end">
+  <a class="wt-btn wt-btn--blue" href="https://www.wondertree.co/pricing" target="_blank" rel="noopener">See the pricing page</a>
+  <a class="wt-btn" href="https://www.wondertree.co/pricing/institutions" target="_blank" rel="noopener">See the institutions page</a>
+  <p>More WonderTree work: <a href="index.html" data-goto="autism">the autism page</a> · <a href="index.html" data-goto="other">other work</a></p>
+</footer>
+
+</main>
+<script src="js/wondertree-pricing.js"></script>
+</body>
+</html>

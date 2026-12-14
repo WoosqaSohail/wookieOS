@@ -1000,68 +1000,21 @@
     },
     wondertree: {
       chrome: 'browser', icon: '◐', label: 'wondertree',
-      title: 'wondertree — case study',
-      width: 980, height: 720,
-      urlbar: 'wondertree.co · case study',
+      title: 'wondertree — pricing case study',
+      width: 1040, height: 760,
+      urlbar: 'woosqa.work/wondertree/pricing',
       body: `
         <div class="wtr2-root" data-wtr2>
 
           <nav class="wtr2-nav">
-            <button class="wtr2-navtab is-active" data-page="overview" type="button">overview</button>
-            <button class="wtr2-navtab" data-page="autism" type="button">autism page</button>
-            <button class="wtr2-navtab" data-page="pricing" type="button">pricing</button>
-            <button class="wtr2-navtab" data-page="other" type="button">other work</button>
+            <button class="wtr2-navtab is-active" data-page="pricing" type="button">Pricing case study</button>
+            <button class="wtr2-navtab" data-page="autism" type="button">Autism page</button>
+            <button class="wtr2-navtab" data-page="other" type="button">Other work</button>
           </nav>
 
-          <!-- ================= PAGE: OVERVIEW ================= -->
-          <div class="wtr2-page is-active" data-wtr2-page="overview">
-            <div class="wtr2-hero">
-              <p class="wtr2-kicker">wondertree.co &middot; b2b healthtech &middot; designer-developer &middot; jun–oct 2026</p>
-              <h1 class="wtr2-h1">Their pages got plenty of traffic. <span class="hl-blue">Now they convert it.</span></h1>
-              <p class="wtr2-hero-sub">WonderTree makes webcam AR games that double as therapy for kids with special needs — parents, therapists and schools buy it, kids just play it, in two languages. I took the pages that matter from research to decision to spec to shipped, then went back and checked the numbers.</p>
-              <div class="wtr2-cta-row">
-                <a class="wtr2-btn wtr2-btn--yellow" href="https://www.wondertree.co/who-we-help/autism" target="_blank" rel="noopener">see the live page
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
-                </a>
-                <a class="wtr2-btn wtr2-btn--ghost" href="https://www.wondertree.co/" target="_blank" rel="noopener">wondertree.co</a>
-              </div>
-              <div class="wtr2-chips">
-                <div class="wtr2-chip"><b>7,655</b><span>clicks / mo</span><em>&uarr; 10.8%</em></div>
-                <div class="wtr2-chip"><b>2.70%</b><span>CTR &middot; was 2.25%</span><em>&uarr; 20%</em></div>
-                <div class="wtr2-chip"><b>8.5</b><span>avg position &middot; was 11.7</span><em>&uarr; 3 spots</em></div>
-                <div class="wtr2-chip"><b>14,270</b><span>sessions / mo</span><em>clarity</em></div>
-              </div>
-            </div>
-
-            <div class="wtr2-sec">
-              <div class="wtr2-sec-head">
-                <h2 class="wtr2-sec-title">What's inside</h2>
-              </div>
-              <p class="wtr2-lede" data-anim>Three pieces of work. Each one has the page itself, and the case study behind it.</p>
-              <div class="wtr2-what">
-                <button class="wtr2-gocard wtr2-gocard--blue" data-goto="autism" type="button" data-anim style="--d:.05s">
-                  <span class="st st--live">live</span>
-                  <span class="tone-dot"></span>
-                  <h4>The autism landing page</h4>
-                  <p>Traffic that wouldn't convert, because the page read like a blog post. Rebuilt as a product-intent page.</p>
-                  <span class="go">open &rarr;</span>
-                </button>
-                <button class="wtr2-gocard wtr2-gocard--yellow" data-goto="pricing" type="button" data-anim style="--d:.12s">
-                  <span class="st st--wip">in progress</span>
-                  <span class="tone-dot"></span>
-                  <h4>Pricing, rebuilt</h4>
-                  <p>Institutions were buying individual licenses because the page never said the institution package existed.</p>
-                  <span class="go">open &rarr;</span>
-                </button>
-                <button class="wtr2-gocard wtr2-gocard--green" data-goto="other" type="button" data-anim style="--d:.19s">
-                  <span class="st st--live">live</span>
-                  <span class="tone-dot"></span>
-                  <h4>Other work</h4>
-                  <p>Twenty cannibalizing pages became four. The trial died. The funnel got simpler. The numbers moved.</p>
-                  <span class="go">open &rarr;</span>
-                </button>
-              </div>
-            </div>
+          <!-- ================= PAGE: PRICING CASE STUDY (wondertree-pricing.html) ================= -->
+          <div class="wtr2-page is-active" data-wtr2-page="pricing">
+            <iframe class="wtr2-pcs" src="wondertree-pricing.html" title="WonderTree pricing case study"></iframe>
           </div>
 
           <!-- ================= PAGE: AUTISM ================= -->
@@ -1117,59 +1070,6 @@
             </div>
           </div>
 
-          <!-- ================= PAGE: PRICING ================= -->
-          <div class="wtr2-page" data-wtr2-page="pricing">
-            <div class="wtr2-sec">
-              <div class="wtr2-sec-head">
-                <span class="wtr2-num wtr2-num--yellow">02</span>
-                <h2 class="wtr2-sec-title">Pricing, rebuilt</h2>
-                <span class="wtr2-sec-status wtr2-sec-status--wip">in progress</span>
-              </div>
-              <p class="wtr2-lede">Research from occupational therapists, real customer stories, and interviews with institutions-package buyers — all pointing at one failure.</p>
-              <div class="wtr2-subnav">
-                <button class="wtr2-subtab is-active" data-sub="page" type="button">the page</button>
-                <button class="wtr2-subtab" data-sub="study" type="button">the case study</button>
-              </div>
-
-              <div class="wtr2-subpage is-active" data-sub="page">
-                <div class="wtr2-cols">
-                  <div class="wtr2-col-text">
-                    <div class="wtr2-beats">
-                      <div class="wtr2-beat" data-anim><b>One account, whole class.</b>Institutions were running every child through a single individual account — because no page told them there was another way.</div>
-                      <div class="wtr2-beat" data-anim style="--d:.08s"><b>Two pages, two doors.</b>Individual and institution pricing split cleanly, each page saying exactly who it's for.</div>
-                      <div class="wtr2-beat" data-anim style="--d:.16s"><b>Free at the door.</b>The trial made way for a free plan — play first, upgrade when they want reports.</div>
-                      <div class="wtr2-beat" data-anim style="--d:.24s"><b>The value math up front.</b>A built-in calculator: a month of WonderTree against a single therapy session.</div>
-                    </div>
-                  </div>
-                  <a class="wtr2-media" data-anim href="https://www.wondertree.co/pricing" target="_blank" rel="noopener">
-                    <video autoplay muted loop playsinline poster="images/pricing-v2.png">
-                      <source src="images/pricing-scroll.mp4" type="video/mp4">
-                    </video>
-                    <span class="wtr2-media-cta">open the live page
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
-                    </span>
-                  </a>
-                </div>
-              </div>
-
-              <div class="wtr2-subpage" data-sub="study">
-                <div class="wtr2-study">
-                  <div class="wtr2-pull" data-anim>People couldn't tell individual and institution pricing apart — so schools and clinics were buying the wrong license.</div>
-                  <ul class="wtr2-moves">
-                    <li data-anim><b>Free, indefinitely — with limits.</b> <span>Free play stays free; a session timer and no reports make upgrading feel like a choice, not a paywall. Families were already paying for a month or three, pausing, and coming back — the free plan keeps them in the product during the pause.</span></li>
-                    <li data-anim style="--d:.07s"><b>We asked the people already using it.</b> <span>Occupational therapists, real customer stories, and interviews with institutions-package buyers — all pointed at the same gap.</span></li>
-                    <li data-anim style="--d:.14s"><b>Say the package's purpose out loud.</b> <span>Better reporting, multi-child dashboards, licenses parents can use at home — the institution plan explains itself instead of assuming you know.</span></li>
-                    <li data-anim style="--d:.21s"><b>DataCamp for the design.</b> <span>Their pricing page nails fold structure and trust signals — we borrowed that discipline: plans grouped by value, yearly billing as the default path.</span></li>
-                  </ul>
-                  <div class="wtr2-result" data-anim>
-                    <span class="r-chip r-chip--blue">in progress</span>
-                    <span class="r-chip">EN + AR</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
           <!-- ================= PAGE: OTHER WORK ================= -->
           <div class="wtr2-page" data-wtr2-page="other">
             <div class="wtr2-sec">
@@ -1185,13 +1085,13 @@
                   <span class="r">live</span>
                 </div>
                 <div class="wtr2-owcard wtr2-owcard--yellow" data-anim style="--d:.08s">
-                  <h4>Freemium rollout</h4>
-                  <p>The 14-day trial wasn't converting, so it made way for a free plan across the site — shipped, reverted same day, re-shipped right, including a fix for stale banner dismissals blocking the new funnel.</p>
-                  <span class="r r--wip">in progress</span>
+                  <h4>One offer everywhere</h4>
+                  <p>We tried a free plan, then went back to one offer on every page: try Premium free for 14 days, no card. Banners, buttons and pricing all say the same thing now.</p>
+                  <span class="r">live</span>
                 </div>
                 <div class="wtr2-owcard wtr2-owcard--green" data-anim style="--d:.16s">
                   <h4>Talk-to-Us funnel</h4>
-                  <p>Retired book-a-demo. Contact form now asks who you are — parent, teacher, school — and bookings go to Microsoft Books.</p>
+                  <p>Retired book-a-demo. Contact form now asks who you are — parent, teacher, school — and bookings go to Microsoft Bookings.</p>
                   <span class="r">live</span>
                 </div>
               </div>
@@ -1202,14 +1102,13 @@
                 <div class="wtr2-stat" data-anim style="--d:.18s"><i class="wtr2-info" tabindex="0"><span class="tip">Microsoft Clarity. Total sessions in the 28 days ending Oct 12, 2026.</span>&#8505;</i><span class="was">&nbsp;</span><span class="now">14,270</span><span class="lbl">sessions / mo</span><span class="up">clarity</span></div>
               </div>
               <p class="wtr2-fine">Impressions fell 7.6% over the same period — on purpose: we stopped chasing low-intent blog traffic. <b>Still broken, kept here on purpose:</b> the ASD Level 2 guide ranks ~5 for its top query at 0.11% CTR — the title answers the wrong question. Next card on the board.</p>
-              <p class="wtr2-fine" style="margin-top:10px;">The whole commit-level timeline lives in <b>notes/wondertree-timeline.md</b>.</p>
             </div>
           </div>
 
           <!-- ================= FOOTER ================= -->
           <div class="wtr2-foot">
             <h3>Everything above is in production.</h3>
-            <p>Landing pages, consolidation 301s, the freemium funnel, the Talk-to-Us intake — live and measurable. The pricing rebuild is next in line.</p>
+            <p>The pricing pages, the autism landing page, the content cleanup and the Talk-to-Us intake are all live.</p>
             <div class="wtr2-cta-row">
               <a class="wtr2-btn wtr2-btn--yellow" href="https://www.wondertree.co/" target="_blank" rel="noopener">open wondertree.co
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
@@ -1229,7 +1128,7 @@
         <div class="hc2-root" data-hc2>
 
           <div class="hc2-hero">
-            <p class="kick">hopencope.com &middot; product manager &middot; jun–sep 2026</p>
+            <p class="kick">hopencope.com &middot; product manager &middot; may–aug 2026</p>
             <h1>Hope &amp; Cope — building their <em>digital front door.</em></h1>
             <p>A psychological support network in Karachi providing evidence-based care for individuals, families, and the community. The team reached out through my Google Developer community and asked for help going digital. As their product manager, I owned what the site says, how it works, and what shipped.</p>
           </div>
@@ -1290,7 +1189,7 @@
             <a class="hc2-btn hc2-btn--teal" href="https://hopencope.com/" target="_blank" rel="noopener">open hopencope.com
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
-            <span class="hc2-foot-meta">product manager · jun–sep 2026 · wookieOS</span>
+            <span class="hc2-foot-meta">product manager · may–aug 2026 · wookieOS</span>
           </div>
 
         </div>`
@@ -2155,7 +2054,14 @@
         });
       });
 
-      animateIn(root.querySelector('[data-wtr2-page="overview"]'));
+      animateIn(root.querySelector('[data-wtr2-page="autism"]'));
+      // links inside the case study iframe ask the window to switch tabs
+      const onMsg = (e) => {
+        if (!document.body.contains(root)) { window.removeEventListener('message', onMsg); return; }
+        const frame = root.querySelector('.wtr2-pcs');
+        if (frame && e.source === frame.contentWindow && e.data && ['autism', 'other'].includes(e.data.wtr2)) showPage(e.data.wtr2);
+      };
+      window.addEventListener('message', onMsg);
     }
 
     // Hope & Cope window: tab shell + scroll animations

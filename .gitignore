@@ -31,5 +31,16 @@ v3-*.png
 wookieos-*.png
 qp-test-*.png
 
+# local working notes for Claude sessions
+notes/portfolio-context.md
+notes/pricing-case-study.md
+notes/pricing-case-study-design.md
+
 # profile readme (goes in woosqa/woosqa repo)
 woosqa-profile-readme.md
+notes/pricing-case-study-build.md
+notes/pricing-sources/
+.playwright-mcp/
+
+# shareable exports, not part of the site
+share/
